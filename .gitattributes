@@ -1,0 +1,13 @@
+# Third-party libraries: exclude from GitHub's language stats
+FoundPawmily/Scripts/angular*.js linguist-vendored
+FoundPawmily/Scripts/i18n/** linguist-vendored
+FoundPawmily/Scripts/bootstrap*.js linguist-vendored
+FoundPawmily/Scripts/jquery*.js linguist-vendored
+FoundPawmily/Scripts/modernizr*.js linguist-vendored
+FoundPawmily/Scripts/Chart*.js linguist-vendored
+FoundPawmily/Scripts/dataTables*.js linguist-vendored
+FoundPawmily/Scripts/pdfmake/** linguist-vendored
+FoundPawmily/Scripts/*.min.js linguist-vendored
+FoundPawmily/Content/bootstrap* linguist-vendored
+FoundPawmily/Content/*.min.css linguist-vendored
+FoundPawmily/Content/src/output.css linguist-generated
